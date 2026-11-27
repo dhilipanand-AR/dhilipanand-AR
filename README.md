@@ -186,14 +186,17 @@ Industrial visit covering paper production processes, industrial waste managemen
 * NPTEL — Bioinformatics: Algorithms & Applications
 * Infosys — Microbiology of Air, Milk, Soil & Food
 * Infosys — Complete Guide to Microbiology
+* Infosys — Java Programming Fundamentals
+* Infosys — Python Fundamentals
 * TCS iON — Career Edge: Young Professional
 * TCS iON — Master Data Management for Beginners
 * Cisco — Introduction to Cyber Security
-* Infosys — Python Fundamentals
 * Simplilearn — Introduction to SQL
-* Infosys — Java Programming Fundamentals
+* Simplilearn — Introduction to Prompt Enginering
 * Saylor — Communicating with Data
 * Diploma in Computer Application
+* HackerRank — SQL (Intermediate)
+* IBM SkillsBuild — AI Fundamentals: Foundations for Understanding AI
 
 ---
 
